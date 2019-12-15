@@ -14,3 +14,7 @@ The `value` field indicates where changes should be replicated to and from. This
 ## Initial Only
 
 There is also an optional boolean `initialOnly` field. The value of this field determines whether to only replicate the field initially or not and defaults to false. This should be used for values which will not change during the course of the game and therefore do not need to be checked and copied more than once.
+
+## NoReplicate
+
+There is also a `@NoReplicate` annotation which specifies the opposite of `@Replicate`: this field/component should not be replicated over the network.
